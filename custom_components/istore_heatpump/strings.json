@@ -1,0 +1,23 @@
+{
+  "title": "iStore Heat Pump",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect your iStore heat pump",
+        "description": "Enter the token and device identifiers from home.istore.net.au. Use the token value only, without the Bearer prefix. See the integration documentation for instructions.",
+        "data": {
+          "access_token": "Access token",
+          "parent_id": "Parent ID (site ID)",
+          "mdm_id": "Device ID (mdmId)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to iStore. Check your internet connection and try again.",
+      "invalid_auth": "The token or device identifiers were rejected. Check the values or obtain a new token."
+    },
+    "abort": {
+      "already_configured": "This heat pump is already configured."
+    }
+  }
+}

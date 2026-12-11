@@ -1,19 +1,14 @@
 {
   "domain": "istore_heatpump",
   "name": "iStore Heat Pump",
-  "version": "1.0.0",
-  "documentation": "https://example.com",
+  "version": "1.1.1",
+  "documentation": "https://github.com/Phill360/istore-ha",
+  "issue_tracker": "https://github.com/Phill360/istore-ha/issues",
   "requirements": [],
   "codeowners": [
-    "@yourname"
+    "@Phill360"
   ],
   "iot_class": "cloud_polling",
   "config_flow": true,
-  "integration_type": "hub",
-  "platforms": [
-    "sensor",
-    "switch",
-    "binary_sensor",
-    "text"
-  ]
+  "integration_type": "hub"
 }
